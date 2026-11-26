@@ -1,0 +1,241 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "9d0d6d15-4d7b-54de-87ea-dfd18d3c80f9")
+	(paper "A3")
+	(title_block
+		(title "FC36 - Raiz")
+		(date "2026-11-26")
+		(rev "R12")
+		(company "FC36 - controladora de voo 36 mm (Pedro)")
+		(comment 1 "STM32F405RGT6 / ArduPilot - pinagem SpeedyBeeF405Mini")
+		(comment 2 "Gerado por scripts/gen_sch.py a partir de scripts/design.py")
+	)
+	(lib_symbols)
+	(sheet
+		(at 30 50)
+		(size 95 40)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "80e3fc00-5221-558e-befb-e7ed98598213")
+		(property "Sheetname" "Alimentacao - entrada VBAT, BEC 5 V, BEC 9 V, 4V5, 3V3, medicao"
+			(at 30 49.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "alimentacao.kicad_sch"
+			(at 30 90.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "FC36"
+				(path "/9d0d6d15-4d7b-54de-87ea-dfd18d3c80f9"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 150 50)
+		(size 95 40)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "987ca36d-98ad-596b-99f8-cff310d34bde")
+		(property "Sheetname" "MCU STM32F405RGT6"
+			(at 150 49.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "mcu.kicad_sch"
+			(at 150 90.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "FC36"
+				(path "/9d0d6d15-4d7b-54de-87ea-dfd18d3c80f9"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 270 50)
+		(size 95 40)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "5811a248-21c9-59df-b9ad-6e7375dbb2af")
+		(property "Sheetname" "Sensores e memoria - IMU, barometro, flash"
+			(at 270 49.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "sensores.kicad_sch"
+			(at 270 90.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "FC36"
+				(path "/9d0d6d15-4d7b-54de-87ea-dfd18d3c80f9"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 30 120)
+		(size 95 40)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "486d08e8-7771-5cba-a0b3-29a534338222")
+		(property "Sheetname" "OSD AT7456E e USB-C"
+			(at 30 119.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "osd_usb.kicad_sch"
+			(at 30 160.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "FC36"
+				(path "/9d0d6d15-4d7b-54de-87ea-dfd18d3c80f9"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 150 120)
+		(size 95 40)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "31f337a6-4016-5c92-b136-c33d598694b5")
+		(property "Sheetname" "Conector do ESC, pads de solda e interfaces"
+			(at 150 119.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "conectores.kicad_sch"
+			(at 150 160.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "FC36"
+				(path "/9d0d6d15-4d7b-54de-87ea-dfd18d3c80f9"
+					(page "6")
+				)
+			)
+		)
+	)
+	(text "FC36 - controladora de voo FPV circular 36 mm, STM32F405RGT6, ArduPilot (firmware SpeedyBeeF405Mini)."
+		(at 30 200 0)
+		(effects
+			(font
+				(size 2 2)
+			)
+			(justify left)
+		)
+		(uuid "9916c4e5-d47b-54d2-9b24-06576ef7e91d")
+	)
+	(text "Inspirada na SpeedyBee F405 Mini: mesmos pads, mesmas UARTs, mesmo conector de ESC; sem Bluetooth."
+		(at 30 206 0)
+		(effects
+			(font
+				(size 2 2)
+			)
+			(justify left)
+		)
+		(uuid "97325879-8cf2-5bd4-aa87-6db3de0f1de8")
+	)
+	(text "Folhas: alimentacao, MCU, sensores/flash, OSD/USB, conectores/pads."
+		(at 30 212 0)
+		(effects
+			(font
+				(size 2 2)
+			)
+			(justify left)
+		)
+		(uuid "6750b5c3-26a0-5c4d-bcf3-9bfb79276d6b")
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+)

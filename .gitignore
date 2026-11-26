@@ -1,0 +1,12 @@
+# Preferências locais, bloqueios e backups do KiCad
+*.kicad_prl
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.kicad_pro-bak
+*-backups/
+~*.lck
+fp-info-cache
+
+# Arquivos gerados pelo sistema
+.DS_Store
+Thumbs.db

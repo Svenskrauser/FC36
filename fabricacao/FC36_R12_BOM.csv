@@ -1,0 +1,41 @@
+Item,Designadores,Qtd/placa,Qtd/painel 2x2,Fabricante,MPN,Valor,Encapsulamento,Footprint,Descricao,LCSC (referência)
+1,C1,1,4,Murata Electronics,GRM21BR61H106KE43L,10uF 50V,0805,C_0805_2012Metric,10uF 50V X5R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS,C440198
+2,C3 C8 C47 C48,4,16,TDK,C3225X7R2A106K250AC,10uF 100V,1210,C_1210_TDK_3225,"10 µF, 100 V, X7R, ±10%",C3883958
+3,C4 C9,2,8,Murata Electronics,GRM21AR72A224KAC5L,220nF 100V,0805,C_0805_Murata_GRM21,"220 nF, 100 V, X7R, ±10%",C913663
+4,C5 C10 C18 C19 C20 C21 C22 C23 C25 C28 C31 C35 C36 C37 C38 C44 C39 C40 C41 C42,20,80,Samsung Electro-Mechanics,CL05B104KO5NNNC,100nF,0402,C_0402_1005Metric,100nF 16V X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS,C1525
+5,C6 C7 C11 C12,4,16,Samsung Electro-Mechanics,CL21A226MAYNNNE,22uF 25V,0805,C_0805_2012Metric,22uF 25V X5R ±20% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS,C602037
+6,C14,1,4,Samsung Electro-Mechanics,CL21A106KAYNNNE,10uF 25V,0805,C_0805_2012Metric,10uF 25V X5R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS,C15850
+7,C15 C45 C46 C27,4,16,Samsung Electro-Mechanics,CL05A105KA5NQNC,1uF,0402,C_0402_1005Metric,1uF 25V X5R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS,C52923
+8,C16 C17 C26,3,12,Samsung Electro-Mechanics,CL05A475MP5NRNC,4.7uF,0402,C_0402_1005Metric,10V 4.7uF X5R ±20% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS,C23733
+9,D1,1,4,MDD,SMF26A,SMF26A,SOD-123FL,D_SOD-123F,-55℃~+150℃ 1uA 200W@10/1000us 26V 31.9V 4.8A@10/1000us 42.1V TVS Unidirectional SOD-123FL ESD and Surge Protection (TVS/ESD) ROHS,C123789
+10,D2 D3,2,8,MDD,B5819WS,B5819WS,SOD-323,D_SOD-323,-55℃~+125℃ 1A 1mA@40V 25A 40V 900mV@3A Independent SOD-323 Schottky Diodes ROHS,C64886
+11,D4,1,4,XINGLIGHT,XL-1005SURC,vermelho,0402,LED_0402_1005Metric,-40℃~+85℃ 1.8V~2.4V 120° 1mm x 0.5mm square LED 200mcd 20mA 50mW 615nm~630nm 625nm Discrete Diode Red Water Clear 0402 LED Indication - Discrete ROHS,C25503345
+12,L1,1,4,Changjiang,FTC404030S100MBCA,10uH,"SMD,4.1x4.1mm",L_Changjiang_FTC404030S,"10uH 110mΩ 3.7A 4.9A ±20% SMD,4.1x4.1mm Molding Power Inductors ROHS",C53285375
+13,L2,1,4,Changjiang,FTC404030S150MBCA,15uH,"SMD,4.1x4.1mm",L_Changjiang_FTC404030S,"SMD,4.1x4.1mm Molding Power Inductors ROHS",C53436370
+14,R1 R3 R8 R26,4,16,UNI-ROYAL(Uniroyal Elec),0402WGF1003TCE,100k,0402,R_0402_1005Metric,-55℃~+155℃ 100kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS,C25741
+15,R2,1,4,YAGEO,RC0402FR-0724K9L,24.9k,0402,R_0402_1005Metric,-55℃~+155℃ 24.9kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS,C138027
+16,R4,1,4,FOJAN,FRC0402F1242TS,12.4k,0402,R_0402_1005Metric,-55℃~+155℃ 12.4kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS,C2929935
+17,R7 R10 R12 R25,4,16,UNI-ROYAL(Uniroyal Elec),0402WGF1001TCE,1k,0402,R_0402_1005Metric,-55℃~+155℃ 1kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS,C11702
+18,R9 R11 R14 R29 R19 R27,6,24,UNI-ROYAL(Uniroyal Elec),0402WGF1002TCE,10k,0402,R_0402_1005Metric,-55℃~+155℃ 10kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS,C25744
+19,U1 U2,2,8,TI,LMR36520FADDAR,LMR36520FADDAR,SO-8,TI_HSOIC-8_DDA0008B_EP2.71x3.4mm,-40℃~+125℃@(TJ) 1 1V~28V 2A 4.2V~65V 400kHz Adjustable Buck Buck Built-in Yes SO-8 DC-DC Converters ROHS,C1858395
+20,U3,1,4,TI,TLV75533PDRVR,TLV75533PDRV,WSON-6-EP(2x2),WSON-6-1EP_2x2mm_P0.65mm_EP1x1.6mm,"-40℃~+125℃@(Tj) 1 238mV@(500mA) 25uA 3.3V 46dB@(100kHz) 5.5V 500mA 71.5uVrms Fixed Over Current Protection、Short Circuit Protection、Thermal shutdown、Enable control、Input under-voltage protection、Output discharge、Built-in soft-start Positive WSON-6-EP(2x2) Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",C2861750
+21,C29 C30 C34,3,12,Samsung Electro-Mechanics,CL05A225MQ5NSNC,2.2uF,0402,C_0402_1005Metric,2.2uF 6.3V X5R ±20% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS,C12530
+22,C32 C33,2,8,FH (Guangdong Fenghua Advanced Tech),0402CG150J500NT,15pF,0402,C_0402_1005Metric,15pF 50V C0G ±5% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS,C1548
+23,D5,1,4,XINGLIGHT,XL-1005UBC,azul,0402,LED_0402_1005Metric,-40℃~+85℃ 120° 20mA 240mcd 3.3V 455nm~475nm 465nm 70mW Blue Discrete Diode Top-mount Water Clear 0402 LED Indication - Discrete ROHS,C22355736
+24,D7,1,4,CJ,1N4148WS,1N4148WS,SOD-323,D_SOD-323,1.25V@150mA 100V 150mA 1uA@75V 200mW 2A 4ns Independent SOD-323 Switching Diodes ROHS,C2128
+25,FB1 FB2,2,8,Murata,BLM15PX601SN1D,600R@100MHz,0402,L_0402_1005Metric,-55℃~+125℃ 1 230mΩ 600Ω@100MHz 900mA ±25% 0402 Ferrite Beads ROHS,C160977
+26,Q2 Q3,2,8,LRC,L2N7002WT1G,2N7002 SOT-323,SOT-323,SOT-323_SC-70,-55℃~+150℃ 1 N-channel 115mA 2.5V 225mW 25pF 50pF 5pF 60V 7.5Ω@10V N-Channel SOT-323 MOSFETs ROHS,C12778
+27,SW1,1,4,XUNPU,TS-1088-AR02016,BOOT,"SMD,4x3mm",SW_SPST_TS-1088-xR020,"-30℃~+80℃ 1.6N 100,000 cycles 12V 2mm 3.9mm 3mm 50mA Black Round Button SMD(SMT) Tab SPST Surface Mount,Vertical Without Bracket SMD,4x3mm Tactile Switches ROHS",C720477
+28,U4,1,4,ST,STM32F405RGT6,STM32F405RGT6,LQFP-64(10x10),LQFP-64_10x10mm_P0.5mm,-40℃~+85℃ 1.8V~3.6V 12bit 12bit 168MHz 192KB 1MB 32 Bit 51 ARM Cortex-M4 Built-in FLASH LQFP-64(10x10) Microcontrollers (MCU/MPU/SOC) ROHS,C15742
+29,Y1,1,4,YXC,XL2EL89COI-111YLC-8M,8MHz,SMD3225-4P,Crystal_SMD_3225-4Pin_3.2x2.5mm,-40℃~+85℃ 12pF 180Ω 8MHz Crystal Oscillator ±10ppm ±20ppm SMD3225-4P Crystals ROHS,C2973805
+30,R17 R18,2,8,UNI-ROYAL(Uniroyal Elec),0402WGF2201TCE,2.2k,0402,R_0402_1005Metric,-55℃~+155℃ 2.2kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS,C25879
+31,U5,1,4,TDK InvenSense,IIM-42652,IIM-42652,LGA-14(2.5x3),LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y,-40℃~+105℃ 1.71V~3.6V LGA-14(2.5x3) Accelerometers ROHS,C2988404
+32,U6,1,4,Infineon,DPS368XTSA1,DPS368XTSA1,VLGA-8(2x2.5),Bosch_LGA-8_2x2.5mm_P0.65mm_ClockwisePinNumbering,-40℃~+85℃ 0.5pa/K 1.7V~3.6V 100pa 27.6ms 30Kpa~1.2bar 500nA 6pa I2C、SPI No VLGA-8(2x2.5) Pressure Sensors ROHS,C3232508
+33,U7,1,4,Winbond,W25Q128JVPIQ,W25Q128JVPIQ,WSON-8-EP(5x6),WSON-8-1EP_6x5mm_P1.27mm_EP3.4x4.3mm,"-40℃~+85℃ 100,000 cycles 10uA 120ms@(32KB) 128Mbit 133MHz 2.7V~3.6V 20 Years Power-on reset、Hardware write protection、Software write protection、Write enable latch、Absolute write protection、Power lock protection SPI WSON-8-EP(5x6) NOR FLASH ROHS",C190862
+34,J1,1,4,Korean Hroparts,TYPE-C-31-M-12,USB-C 16P (NO 14),SMD,USB_C_Receptacle_HRO_TYPE-C-31-M-12_FC36,"-30℃~+80℃ 1 10,000 cycles 16P 20V 5A 7.35mm Female Surface Mount, Right Angle Type-C SMD USB Connectors ROHS",C165948
+35,R21 R22,2,8,UNI-ROYAL(Uniroyal Elec),0402WGF750JTCE,75,0402,R_0402_1005Metric,-55℃~+155℃ 50V 62.5mW 75Ω Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS,C25133
+36,R23 R24,2,8,UNI-ROYAL(Uniroyal Elec),0402WGF5101TCE,5.1k,0402,R_0402_1005Metric,-55℃~+155℃ 5.1kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS,C25905
+37,U8,1,4,ZHONGKEWEI,AT7456E,AT7456E,HTSSOP-28-EP,HTSSOP-28-1EP_4.4x9.7mm_P0.65mm_EP2.75x6.2mm,-40℃~+85℃ 3.15V~5.25V Built-in+External HTSSOP-28-EP Microcontrollers (MCU/MPU/SOC) ROHS,C82351
+38,U9,1,4,ST,USBLC6-2P6,USBLC6-2P6,SOT-666-6,SOT-666,-40℃~+125℃ 150nA 17V 2 3.5pF 5.25V 5A@8/20us 6V ESD IEC 61000-4-2 Unidirectional SOT-666-6 ESD and Surge Protection (TVS/ESD) ROHS,C15999
+39,Y2,1,4,YXC,X201627MOB4SI,27MHz,SMD2016-4P,Crystal_SMD_2016-4Pin_2.0x1.6mm,-40℃~+85℃ 100Ω 12pF 27MHz Crystal Oscillator ±10ppm ±20ppm SMD2016-4P Crystals ROHS,C5210654
+40,J2,1,4,JST,BM08B-SRSS-TB(LF)(SN),ESC SH1.0 8P,"SMD,P=1mm",JST_SH_BM08B-SRSS-TB_1x08-1MP_P1.00mm_Vertical,"-25℃~+85℃ 1 10mm 1A 1mm 1x8P 3.6mm 4.25mm 50V 8 8P Auxiliary Solder Pin Copper alloy PA SH Surface Mount,Vertical Tin UL94V-0 White SMD,P=1mm Wire To Board Connector ROHS",C160394

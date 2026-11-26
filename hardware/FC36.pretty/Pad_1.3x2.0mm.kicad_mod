@@ -1,0 +1,136 @@
+(footprint "Pad_1.3x2.0mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Pad de solda de fio 1,3 x 2,0 mm (FC36, onde falta espaco)")
+	(tags "pad solda fio")
+	(property "Reference" "REF**"
+		(at 0 -2 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "81462e79-2f39-4df6-b028-f86bad1aae7e")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Value" "Pad_1.3x2.0mm"
+		(at 0 2 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2fc14848-3303-4082-9018-0fd26b732e5c")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c5ec3c6e-9f99-4077-98ba-b1abd67668c0")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "test point"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8fdbe5e6-a858-4e54-b0c0-875d4a424396")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "LCSC" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b4401e0d-f6b7-4399-8c1e-6c97ac9ec8de")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MPN" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ef7b6e69-2c43-4faa-be1a-b77c278a6328")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Fabricante" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b7a52d8d-1ffe-40ca-9915-486a7335075d")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Nota" "pad de solda ESC_G"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "858df06e-0866-4f1c-bc69-607a82754afc")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(sheetname "Conector do ESC, pads de solda e interfaces")
+	(sheetfile "conectores.kicad_sch")
+	(attr smd exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -0.67 -1.02)
+		(end 0.67 1.02)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "e4b9114a-3fc4-4a4e-9cce-5e959dce934b")
+	)
+	(fp_rect
+		(start -0.65 -1)
+		(end 0.65 1)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "ee10c760-51cd-46cb-b463-7a85b20ccc99")
+	)
+	(pad "1" smd roundrect
+		(at 0 0)
+		(size 1.3 2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "84e8f605-38e8-4994-b9ff-d0303b9e7d9c")
+	)
+	(embedded_fonts no)
+)

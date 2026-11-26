@@ -1,0 +1,14 @@
+FC36 R12
+
+O projeto FC36 está sob a GNU Affero General Public License, versão 3.
+Consulte LICENSE para o texto da licença.
+
+As bibliotecas locais incluem dados de símbolos e footprints provenientes
+das bibliotecas KiCad, com adaptações para a FC36. Os dados derivados
+preservam a Creative Commons Attribution-ShareAlike 4.0 International
+e a exceção da biblioteca KiCad.
+
+Projeto e contribuidores KiCad Libraries:
+https://www.kicad.org/libraries/
+https://www.kicad.org/libraries/license/
+https://creativecommons.org/licenses/by-sa/4.0/legalcode
