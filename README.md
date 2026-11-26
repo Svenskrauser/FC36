@@ -5,18 +5,18 @@
 </p>
 
 <p align="center">
-  <strong>Controladora de voo circular para drones pequenos</strong><br>
-  <a href="#abra-no-kicad">Projeto KiCad</a> ·
-  <a href="#pinagem">Pinagem</a> ·
-  <a href="#arquivos-de-fabricação">Fabricação</a> ·
+  <strong>36 mm circular STM32F405 flight controller for autonomous drones</strong><br>
+  <a href="#open-in-kicad">KiCad project</a> ·
+  <a href="#pinout">Pinout</a> ·
+  <a href="#manufacturing-files">Manufacturing</a> ·
   <a href="LICENSE">AGPLv3</a>
 </p>
 
-A **FC36** reúne controle de voo, sensores inerciais, barômetro, registro de voo e OSD analógico em uma PCB de **Ø36 mm**. Os quatro furos M2 seguem o padrão **20 × 20 mm**. O ESC 4 em 1 é externo, com conexão por JST-SH de oito posições ou pelos pads de solda.
+The **FC36** combines flight control, inertial sensing, a barometer, flight logging, and analog OSD on a circular **36 mm PCB**. Four M2 mounting holes follow a **20 × 20 mm** pattern. An external 4-in-1 ESC connects through an 8-pin JST-SH connector or the corresponding solder pads.
 
-> **R12 · Primeiro artigo.** No KiCad 10.0.7, a unidade passou no ERC com zero ocorrências e no DRC com zero erros, zero conexões abertas e zero divergências entre PCB e esquema. O DRC registrou nove avisos de diferença em relação à biblioteca de footprints. A revisão aguarda aprovação CAM e ensaios físicos de alimentação, USB e funcionamento.
+> **R12 · First article.** In KiCad 10.0.7, the board had zero ERC findings, zero DRC errors, zero unconnected items, and zero PCB-to-schematic mismatches. DRC reported nine footprint library mismatch warnings. CAM approval and physical testing of power delivery, USB, and board functionality are pending.
 
-## A placa em 3D
+## 3D views
 
 <p align="center">
   <a href="assets/fc36-topo.webp"><img src="assets/fc36-topo.webp" width="48%" alt="Top view of the FC36, with USB-C and STM32F405."></a>
@@ -24,7 +24,7 @@ A **FC36** reúne controle de voo, sensores inerciais, barômetro, registro de v
 </p>
 
 <details>
-<summary>Ver a placa em movimento</summary>
+<summary>See the board in motion</summary>
 
 <p align="center">
   <img src="assets/fc36-perspectiva.gif" width="95%" alt="A loop of original KiCad renders of the FC36 R12 at different angles.">
@@ -32,52 +32,52 @@ A **FC36** reúne controle de voo, sensores inerciais, barômetro, registro de v
 
 </details>
 
-## O que tem na placa
+## Hardware specifications
 
-| Recurso | R12 |
+| Feature | R12 |
 | --- | --- |
-| Formato | Circular, Ø36 mm, quatro furos não metalizados de Ø2,2 mm, espaçamento de 20 × 20 mm |
-| PCB | Seis camadas, espessura de 1,6 mm, acabamento ENIG e montagem nas duas faces |
-| Processador | STM32F405RGT6 |
-| Sensores | IMU TDK IIM-42652 e barômetro Infineon DPS368 |
-| Vídeo e logs | OSD analógico AT7456E e flash SPI W25Q128JV de 16 MB |
-| Alimentação | Entrada projetada para 3–6S e BECs de 5 V e 9 V |
-| Interfaces | USB-C, SBUS, UART, I²C e conexão para ESC com quatro sinais de motor |
-| Firmware alvo | [ArduCopter 4.7.3 para SpeedyBeeF405Mini](https://firmware.ardupilot.org/Copter/stable-4.7.3/SpeedyBeeF405Mini/), pendente de validação na FC36 |
+| Form factor | Circular, 36 mm in diameter, with four non-plated mounting holes, each 2.2 mm in diameter, on a 20 × 20 mm pattern |
+| PCB | Six layers, 1.6 mm thick, ENIG finish, and double-sided assembly |
+| Microcontroller | STM32F405RGT6 |
+| Sensors | TDK IIM-42652 IMU and Infineon DPS368 barometer |
+| Video and logging | AT7456E analog OSD and 16 MB of W25Q128JV SPI flash |
+| Power | Input designed for 3–6S batteries, with 5 V and 9 V BECs |
+| Interfaces | USB-C, SBUS, UART, I²C, and an ESC connection with four motor signals |
+| Target firmware | [ArduCopter 4.7.3 for SpeedyBeeF405Mini](https://firmware.ardupilot.org/Copter/stable-4.7.3/SpeedyBeeF405Mini/), pending validation on the FC36 |
 
-## Abra no KiCad
+## Open in KiCad
 
-1. Clone este repositório ou baixe o ZIP pelo menu **Code**.
-2. Abra [hardware/FC36.kicad_pro](hardware/FC36.kicad_pro) no **KiCad 10**, com as bibliotecas padrão e os modelos 3D instalados.
-3. Abra [o esquema](hardware/FC36.kicad_sch) ou [o layout](hardware/FC36.kicad_pcb) pelo gerenciador do projeto. Para inspecionar a montagem no editor de PCB, abra **Exibir → Visualizador 3D**.
+1. Clone this repository or download the ZIP from the **Code** menu.
+2. Open [hardware/FC36.kicad_pro](hardware/FC36.kicad_pro) in **KiCad 10** with the standard libraries and 3D models installed.
+3. Open the [schematic](hardware/FC36.kicad_sch) or [PCB layout](hardware/FC36.kicad_pcb) from the project manager. To inspect the assembly, choose **View → 3D Viewer** in the PCB Editor.
 
-O esquema também está disponível em [PDF](docs/esquematico-r12.pdf). A pasta [hardware](hardware) inclui os símbolos, footprints e modelos locais usados pelo projeto.
+The schematic is also available as a [PDF](docs/esquematico-r12.pdf). The [hardware](hardware) directory contains the project's local symbols, footprints, and 3D models.
 
-## Pinagem
+## Pinout
 
-O [mapa de pinagem da R12](docs/pinagem-r12.svg) mostra os 40 pads, com o USB-C para cima nas duas vistas. Os sinais do ESC aparecem no conector J2 e nos pads correspondentes do verso.
+The [R12 pinout diagram](docs/pinagem-r12.svg) shows all 40 pads, with the USB-C connector at the top in both views. ESC signals are available at connector J2 and the corresponding pads on the bottom side.
 
 <details>
-<summary>Ver o mapa de pinagem</summary>
+<summary>View the pinout diagram</summary>
 
 <p align="center">
-  <img src="docs/pinagem-r12.svg" width="100%" alt="Mapa de ligação da FC36 R12 com os 40 pads identificados no topo e no verso.">
+  <img src="docs/pinagem-r12.svg" width="100%" alt="FC36 R12 pinout diagram showing all 40 labeled pads on the top and bottom sides.">
 </p>
 
 </details>
 
-## Arquivos de fabricação
+## Manufacturing files
 
-Arquivos da **placa unitária R12**, destinados à análise CAM e ao primeiro artigo.
+These files cover the **single R12 board** for CAM review and first-article fabrication.
 
-| Arquivo | Conteúdo |
+| File | Contents |
 | --- | --- |
-| [Gerbers e furação](fabricacao/FC36_R12_Gerbers.zip) | Seis camadas de cobre e arquivos de fabricação |
-| [BOM com MPN](fabricacao/FC36_R12_BOM.csv) | Componentes e códigos de fabricante |
-| [BOM JLCPCB](fabricacao/FC36_R12_BOM_JLCPCB.csv) · [CPL JLCPCB](fabricacao/FC36_R12_CPL_JLCPCB.csv) | Lista de montagem, posição e orientação dos componentes |
+| [Gerbers and drill files](fabricacao/FC36_R12_Gerbers.zip) | Six copper layers and fabrication data |
+| [BOM with manufacturer part numbers](fabricacao/FC36_R12_BOM.csv) | Components and manufacturer part numbers |
+| [JLCPCB BOM](fabricacao/FC36_R12_BOM_JLCPCB.csv) · [JLCPCB CPL](fabricacao/FC36_R12_CPL_JLCPCB.csv) | Assembly parts list, component positions, and orientations |
 
-A especificação CAM prevê seis camadas de cobre de 35 µm e preenchimento com epóxi e capeamento das 15 vias nos pads térmicos dos dois BECs. Confira o empilhamento, as tolerâncias e a prévia da montagem com o fabricante antes do pedido. O primeiro artigo ainda precisa confirmar os dois BECs sob carga, o USB e o funcionamento em bancada.
+The CAM specification calls for six 35 µm copper layers and epoxy fill and cap for the 15 vias in the two BEC thermal pads. Confirm the stackup, tolerances, and assembly preview with your manufacturer before placing an order. First-article bench testing must still verify both BECs under load, USB, and board functionality.
 
-## Licença
+## License
 
-O projeto FC36 está sob a [GNU Affero General Public License v3.0](LICENSE). Os avisos relativos ao material de biblioteca do KiCad constam no [NOTICE](NOTICE.txt).
+The FC36 project is licensed under the [GNU Affero General Public License v3.0](LICENSE). See [NOTICE](NOTICE.txt) for the KiCad library material notices.
