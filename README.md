@@ -1,7 +1,7 @@
 # FC36
 
 <p align="center">
-  <img src="assets/fc36-capa.webp" width="100%" alt="FC36 R12 em perspectiva. Controladora de voo circular de 36 mm, com seis camadas e STM32F405.">
+  <img src="assets/fc36-capa.webp" width="100%" alt="FC36 R12 in perspective. STM32F405 board for autonomous drones, 36 mm in diameter, designed for ArduPilot.">
 </p>
 
 <p align="center">
@@ -19,15 +19,15 @@ A **FC36** reúne controle de voo, sensores inerciais, barômetro, registro de v
 ## A placa em 3D
 
 <p align="center">
-  <a href="assets/fc36-topo.webp"><img src="assets/fc36-topo.webp" width="48%" alt="Render do topo da FC36, com USB-C e STM32F405."></a>
-  <a href="assets/fc36-verso.webp"><img src="assets/fc36-verso.webp" width="48%" alt="Render do verso da FC36, com reguladores, OSD e conector do ESC."></a>
+  <a href="assets/fc36-topo.webp"><img src="assets/fc36-topo.webp" width="48%" alt="Top view of the FC36, with USB-C and STM32F405."></a>
+  <a href="assets/fc36-verso.webp"><img src="assets/fc36-verso.webp" width="48%" alt="Bottom view of the FC36, with regulators, OSD and ESC connector."></a>
 </p>
 
 <details>
 <summary>Ver a placa em movimento</summary>
 
 <p align="center">
-  <img src="assets/fc36-perspectiva.gif" width="95%" alt="Animação em loop da FC36 R12, com vistas originais do KiCad em vários ângulos.">
+  <img src="assets/fc36-perspectiva.gif" width="95%" alt="A loop of original KiCad renders of the FC36 R12 at different angles.">
 </p>
 
 </details>
@@ -43,7 +43,7 @@ A **FC36** reúne controle de voo, sensores inerciais, barômetro, registro de v
 | Vídeo e logs | OSD analógico AT7456E e flash SPI W25Q128JV de 16 MB |
 | Alimentação | Entrada projetada para 3–6S e BECs de 5 V e 9 V |
 | Interfaces | USB-C, SBUS, UART, I²C e conexão para ESC com quatro sinais de motor |
-| Firmware alvo | ArduPilot, pendente de validação nesta placa |
+| Firmware alvo | [ArduCopter 4.7.3 para SpeedyBeeF405Mini](https://firmware.ardupilot.org/Copter/stable-4.7.3/SpeedyBeeF405Mini/), pendente de validação na FC36 |
 
 ## Abra no KiCad
 
